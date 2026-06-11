@@ -147,7 +147,11 @@ lib/
                  ├── section_label.dart
                  ├── meta_tile.dart
                  ├── field_label.dart
-                 └── add_task_bottom_sheet.dart
+                 ├── add_task_bottom_sheet.dart
+                 ├── task_detail_description_box.dart
+                 ├── task_detail_hero_app_bar.dart
+                 ├── task_detail_meta_card.dart
+                 └── task_detail_toggle_button.dart
 ```
 
 ### Dependency direction
